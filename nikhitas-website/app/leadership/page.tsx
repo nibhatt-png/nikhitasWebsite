@@ -37,7 +37,7 @@ const roles: Role[] = [
     bg: "bg-note-rose",
     rotate: "-rotate-1",
     desc: [
-      "Working on establishing the first Planned Parenthood Generation Action Chapter at the Claremont Colleges. As Student Data Manager, organized campaigns, kept students engaged, and empowered others to fight for reproductive justice on campus.",
+      "Worked on establishing the first Planned Parenthood Generation Action Chapter at the Claremont Colleges. As Student Data Manager, organized campaigns, kept students engaged, and empowered others to fight for reproductive justice on campus.",
     ],
   },
   {
@@ -50,8 +50,7 @@ const roles: Role[] = [
     bg: "bg-note-sage",
     rotate: "rotate-1",
     desc: [
-      "Led operations for a 30+ member philanthropic coding organization, overseeing project execution and coordinating across multiple active community partnerships.",
-      "Sourced and established partnerships with MIT, the California Botanic Garden, and the Children's Foundation of America.",
+      "Led operations for a 30+ member philanthropic coding organization, overseeing project execution and coordinating across multiple active community partnerships, and sourced and established partnerships with MIT, the California Botanic Garden, and the Children's Foundation of America.",
     ],
   },
   {
@@ -86,11 +85,8 @@ export default function Leadership() {
       <Nav current="leadership" />
 
       <div className="relative pt-20 pb-24 px-8 max-w-[1400px] mx-auto">
-        <p className="font-display font-bold text-xs tracking-[0.2em] text-[var(--ink-faint)] mb-3 uppercase">
+        <h1 className="font-display font-black text-5xl md:text-6xl leading-[1.05] tracking-tight text-[var(--ink)] mb-14">
           Leadership
-        </p>
-        <h1 className="font-display font-black text-5xl md:text-6xl leading-[1.05] tracking-tight text-[var(--ink)] mb-14 max-w-3xl">
-          Community, advocacy, and organizing.
         </h1>
 
         <div className="grid sm:grid-cols-2 gap-x-8 gap-y-14">
