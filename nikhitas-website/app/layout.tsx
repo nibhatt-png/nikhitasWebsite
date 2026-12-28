@@ -1,25 +1,25 @@
 import type { Metadata } from "next";
-import { Figtree, Inter, Shantell_Sans } from "next/font/google";
+import { Cormorant_Garamond, DM_Sans, Newsreader } from "next/font/google";
 import "./globals.css";
 
-const figtree = Figtree({
+const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: "500",
   style: ["normal", "italic"],
-  variable: "--font-figtree",
+  variable: "--font-cormorant",
 });
 
-const inter = Inter({
+// Variable weight is required to get the optical-size axis the design uses.
+const newsreader = Newsreader({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-inter",
+  axes: ["opsz"],
+  variable: "--font-newsreader",
 });
 
-const shantellSans = Shantell_Sans({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  weight: ["500", "600"],
-  style: ["italic"],
-  variable: "--font-shantell",
+  weight: ["400", "500"],
+  variable: "--font-dm-sans",
 });
 
 export const metadata: Metadata = {
@@ -33,19 +33,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${figtree.variable} ${inter.variable} ${shantellSans.variable} antialiased relative isolate`}
-      >
-        <div
-          className="fixed inset-0 -z-10 bg-cover bg-center opacity-60 pointer-events-none"
-          style={{ backgroundImage: "url('/og.png')" }}
-          aria-hidden="true"
-        />
-        <div className="fixed inset-0 -z-10 bg-[var(--canvas)]/35 pointer-events-none" aria-hidden="true" />
-
-        {children}
-      </body>
+    <html lang="en" className={`${cormorant.variable} ${newsreader.variable} ${dmSans.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }
